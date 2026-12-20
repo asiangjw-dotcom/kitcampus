@@ -1,1 +1,655 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0A0F">
+  <title>Top Up Game Blood Strike | Gold Cepat &amp; Aman via User ID</title>
+  <meta name="description" content="Top Up Game Blood Strike tanpa login akun. Cukup masukkan User ID, pilih nominal Gold, bayar, dan Gold masuk dalam hitungan menit. Panduan lengkap top up BS.">
+  <link rel="canonical" href="https://kitcampus.com/home/blood-strike">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Top Up Game Blood Strike | Gold Cepat via User ID">
+  <meta property="og:description" content="Top Up Game Blood Strike langsung ke akun tanpa password. Cek daftar nominal Gold, cara menemukan User ID, dan peringatan penting sebelum transaksi.">
+  <meta property="og:url" content="https://kitcampus.com/home/blood-strike">
+  <link rel="shortcut icon" type="image/x-icon" media="all" href="https://cdn-bs-image.sirv.com/Images/bs.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    :root {
+      --bg: #0A0A0F;
+      --surface: #111118;
+      --surface2: #181822;
+      --blood: #C8102E;
+      --blood-bright: #FF2A3C;
+      --blood-dim: #6B0A18;
+      --text: #E8E8ED;
+      --muted: #7A7A8C;
+      --line: #22222E;
+      --glow: 0 0 28px rgba(200, 16, 46, .35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse 70% 40% at 50% -5%, rgba(200,16,46,.14), transparent 65%),
+        linear-gradient(rgba(200,16,46,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(200,16,46,.025) 1px, transparent 1px),
+        var(--bg);
+      background-size: auto, 48px 48px, 48px 48px, auto;
+      font-family: "Barlow Condensed", "Rajdhani", sans-serif;
+      line-height: 1.6;
+      letter-spacing: .02em;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 36px)); margin: auto; }
 
+    /* HEADER */
+    header {
+      position: sticky; top: 0; z-index: 30;
+      background: rgba(10,10,15,.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 1px 0 rgba(200,16,46,.3), 0 12px 44px rgba(0,0,0,.7);
+    }
+    .nav {
+      min-height: 72px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.7rem;
+      letter-spacing: .06em;
+      color: var(--text);
+    }
+    .brand em { color: var(--blood-bright); font-style: normal; }
+    .links {
+      display: flex; gap: 24px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: .68rem;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      color: var(--muted);
+    }
+    .links a:hover { color: var(--blood-bright); }
+    .nav-cta {
+      display: inline-flex; align-items: center;
+      padding: 9px 20px;
+      background: var(--blood);
+      color: #fff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      clip-path: polygon(7px 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%, 0 7px);
+      box-shadow: var(--glow);
+      transition: background .2s;
+    }
+    .nav-cta:hover { background: var(--blood-bright); }
+
+    /* HERO */
+    .hero { padding: 70px 0 56px; position: relative; }
+    .hero::before {
+      content: "";
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse 55% 45% at 78% 18%, rgba(200,16,46,.16), transparent 70%);
+      pointer-events: none;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr .92fr;
+      gap: 44px;
+      align-items: center;
+      position: relative;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: .64rem;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--blood-bright);
+      padding: 5px 12px;
+      border: 1px solid rgba(200,16,46,.4);
+      background: rgba(200,16,46,.07);
+    }
+    .eyebrow::before {
+      content: "";
+      width: 20px; height: 1px;
+      background: var(--blood-bright);
+      box-shadow: 0 0 8px var(--blood-bright);
+    }
+    h1 {
+      margin: 16px 0 14px;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(2.6rem, 5.2vw, 4.4rem);
+      line-height: .95;
+      letter-spacing: .01em;
+      font-weight: 400;
+    }
+    h1 span { color: var(--blood-bright); text-shadow: 0 0 20px rgba(200,16,46,.65); }
+    .lead {
+      color: var(--muted);
+      font-size: 1.06rem;
+      max-width: 600px;
+      font-weight: 500;
+    }
+    .hero-actions {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px;
+    }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 12px 24px;
+      background: var(--blood);
+      color: #fff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+      box-shadow: var(--glow);
+      transition: background .2s, box-shadow .2s;
+      border: 0;
+      cursor: pointer;
+    }
+    .button:hover { background: var(--blood-bright); box-shadow: 0 0 34px rgba(200,16,46,.5); }
+    .button.ghost {
+      background: transparent;
+      color: var(--blood-bright);
+      box-shadow: inset 0 0 0 1px var(--blood);
+    }
+    .button.ghost:hover { background: rgba(200,16,46,.12); box-shadow: inset 0 0 0 1px var(--blood-bright), var(--glow); }
+
+    /* VISUAL */
+    .visual {
+      position: relative;
+      min-height: 360px;
+      padding: 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,.7), inset 0 0 60px rgba(200,16,46,.05);
+      clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+    }
+    .visual::before {
+      content: "";
+      position: absolute;
+      width: 240px; height: 240px;
+      right: -60px; top: -70px;
+      background: rgba(200,16,46,.12);
+      border-radius: 50%;
+      filter: blur(2px);
+      box-shadow: 0 0 80px rgba(200,16,46,.35);
+      pointer-events: none;
+    }
+    .visual-inner {
+      position: relative;
+      z-index: 2;
+      min-height: 326px;
+      border: 1px dashed rgba(200,16,46,.45);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      color: var(--blood-bright);
+    }
+    .visual-icon {
+      width: 60px; height: 60px;
+      display: grid; place-items: center;
+      background: rgba(200,16,46,.12);
+      font-size: 1.7rem;
+      margin-bottom: 14px;
+      box-shadow: 0 0 26px rgba(200,16,46,.4);
+      clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    }
+    .visual-inner strong {
+      color: var(--text);
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.5rem;
+      letter-spacing: .04em;
+      font-weight: 400;
+    }
+    .visual-inner p { color: var(--muted); max-width: 280px; margin: 6px 0 0; font-size: .9rem; }
+    .banner-image {
+      width: 100%;
+      height: 100%;
+      min-height: 326px;
+      object-fit: cover;
+      display: block;
+      position: relative;
+      z-index: 3;
+      filter: contrast(1.05) saturate(1.1);
+    }
+
+    /* SECTIONS */
+    .section { padding: 60px 0; position: relative; }
+    .section-head { max-width: 740px; margin-bottom: 28px; }
+    .kicker {
+      display: inline-block;
+      font-family: "JetBrains Mono", monospace;
+      font-size: .64rem;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--blood-bright);
+      padding: 4px 10px;
+      border-left: 2px solid var(--blood-bright);
+      background: rgba(200,16,46,.06);
+    }
+    h2 {
+      margin: 12px 0 12px;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: clamp(1.9rem, 3.4vw, 2.8rem);
+      line-height: 1.05;
+      font-weight: 400;
+      letter-spacing: .02em;
+    }
+    h2 span { color: var(--blood-bright); }
+    h3 {
+      margin: 0 0 8px;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      letter-spacing: .04em;
+    }
+    .section-head p, .card p {
+      color: var(--muted);
+      margin: 0 0 10px;
+      font-size: .98rem;
+      font-weight: 500;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 24px;
+      position: relative;
+      clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+    }
+    .card::before {
+      content: "";
+      position: absolute; left: 0; top: 0;
+      width: 100%; height: 1px;
+      background: linear-gradient(90deg, var(--blood-bright), transparent 65%);
+      opacity: .6;
+    }
+    .card-icon {
+      width: 42px; height: 42px;
+      display: grid; place-items: center;
+      background: rgba(200,16,46,.12);
+      color: var(--blood-bright);
+      font-size: 1.2rem;
+      margin-bottom: 16px;
+      box-shadow: 0 0 18px rgba(200,16,46,.25);
+    }
+
+    /* CHECKLIST */
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 18px 0 0;
+      display: grid;
+      gap: 10px;
+    }
+    .checklist li {
+      padding: 14px 18px 14px 44px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--blood-bright);
+      position: relative;
+      color: var(--muted);
+      font-size: .94rem;
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+    }
+    .checklist li::before {
+      content: "›";
+      position: absolute; left: 17px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--blood-bright);
+      font-family: "JetBrains Mono", monospace;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .checklist li strong { color: var(--text); }
+
+    /* PACKAGE TABLE */
+    .package-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .pkg {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 16px 14px;
+      text-align: center;
+      clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+      transition: border-color .2s;
+    }
+    .pkg:hover { border-color: rgba(200,16,46,.5); }
+    .pkg .amount {
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.6rem;
+      color: var(--blood-bright);
+      letter-spacing: .03em;
+    }
+    .pkg .label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: .62rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-top: 2px;
+    }
+
+    /* FAQ */
+    .faq { display: grid; gap: 10px; }
+    details {
+      border: 1px solid var(--line);
+      padding: 16px 18px;
+      background: var(--surface);
+      position: relative;
+      clip-path: polygon(9px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 9px);
+      transition: border-color .2s;
+    }
+    details[open] { border-color: rgba(200,16,46,.55); }
+    details::before {
+      content: "";
+      position: absolute; left: 0; top: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(180deg, var(--blood-bright), transparent);
+      opacity: .55;
+    }
+    summary {
+      cursor: pointer;
+      font-family: "Bebas Neue", sans-serif;
+      font-size: 1.1rem;
+      letter-spacing: .04em;
+      color: var(--text);
+      list-style: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 14px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      color: var(--blood-bright);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      transition: transform .2s;
+    }
+    details[open] summary::after { transform: rotate(45deg); }
+    details p {
+      color: var(--muted);
+      margin: 12px 0 0;
+      font-size: .94rem;
+      font-weight: 500;
+    }
+
+    .notice {
+      border-left: 3px solid var(--blood-bright);
+      padding: 14px 16px;
+      background: var(--surface);
+      color: var(--muted);
+      font-size: .92rem;
+      box-shadow: 0 0 26px rgba(200,16,46,.08);
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: .84rem;
+      background: var(--surface);
+      position: relative;
+    }
+    footer::before {
+      content: "";
+      position: absolute; left: 0; right: 0; top: -1px; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--blood-bright), transparent);
+      opacity: .6;
+    }
+    .footer-row {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 18px; flex-wrap: wrap;
+    }
+    .footer-links {
+      display: flex; gap: 16px; flex-wrap: wrap;
+      font-family: "JetBrains Mono", monospace;
+      font-size: .66rem;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+    .footer-links a:hover { color: var(--blood-bright); }
+
+    .site-logo { width: 155px; height: 52px; object-fit: contain; display: block; }
+    .brand { display: flex; align-items: center; }
+
+    /* CAROUSEL (original, kept as-is) */
+    .Musang178 {
+      width: 100%;
+      max-width: 668px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-radius: 6px;
+      position: relative;
+    }
+    .Musang178 .carousel-track {
+      display: flex;
+      width: calc(110px * 3);
+      animation: sigma-slide 20s infinite;
+    }
+    .Musang178 .slide { width: 110px; flex-shrink: 0; }
+    .Musang178 .slide img { width: 100%; height: auto; display: block; border-radius: 6px; }
+    @keyframes sigma-slide {
+      0%   { transform: translateX(0); }
+      33%  { transform: translateX(-110px); }
+      66%  { transform: translateX(-600px); }
+      100% { transform: translateX(0); }
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero { padding-top: 48px; }
+      .cards { grid-template-columns: 1fr 1fr; }
+      .links { gap: 14px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 28px); }
+      .links { display: none; }
+      .nav { min-height: 64px; }
+      .nav-cta { padding: 8px 13px; font-size: .64rem; }
+      .hero { padding: 38px 0 32px; }
+      .hero-grid { gap: 28px; }
+      .cards { grid-template-columns: 1fr; }
+      .section { padding: 44px 0; }
+      .card { padding: 20px; }
+    }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <!-- LOGO ASLI — jangan diubah dulu, ganti manual nanti -->
+      <a class="brand" href="https://kitcampus.com/home/blood-strike" aria-label="Beranda">
+        <img src="https://cdn-bs-image.sirv.com/Images/blood-strike.avif"
+             alt="Logo"
+             class="site-logo">
+      </a>
+      <nav class="links" aria-label="Navigasi utama">
+        <a href="#top-up-game">Top Up Game</a>
+        <a href="#top-up-bs">Top Up BS</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="nav-cta" href="#">Hubungi</a>
+    </div>
+  </header>
+
+  <main id="beranda">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Top Up Game Blood Strike · User ID Only</div>
+          <h1>Top Up Game <span>Blood Strike</span> Tanpa Login Akun</h1>
+          <p class="lead">Top up game Blood Strike langsung ke akunmu cukup dengan User ID. Tidak perlu password, tidak perlu email. Pilih nominal Gold, bayar, dan Gold masuk dalam hitungan menit. Tapi sebelum itu, pastikan ID kamu benar — karena salah ID berarti Gold masuk ke orang lain dan hampir mustahil dikembalikan.</p>
+          <div class="hero-actions">
+            <a class="button" href="#top-up-bs">TOP UP BS</a>
+            <a class="button ghost" href="#top-up-game">Top Up Game</a>
+          </div>
+        </div>
+        <!-- VISUAL ASLI — banner image tetap dipakai -->
+        <div class="visual" aria-label="Area gambar utama">
+          <div class="visual">
+            <img
+              src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id"
+              alt="Banner"
+              class="banner-image"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAROUSEL ASLI — gambar tidak diubah -->
+    <div class="Musang178">
+      <div class="carousel-track">
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+        <div class="slide">
+          <img src="https://cdn-bs-image.sirv.com/Images/top-up-game-blood-strike-gold-cepat-aman-via-user-id" alt="Banner" />
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION: TOP UP GAME (anchor #top-up-game) -->
+    <section class="section" id="top-up-game">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Top Up Game</span>
+          <h2>Top Up Game <span>Blood Strike</span> — Daftar Nominal Gold</h2>
+          <p>Top up game Blood Strike mengacu pada daftar in-app purchase yang tercatat di App Store dan platform top-up pihak ketiga. Harga dalam USD dan dapat berbeda tergantung region, platform, serta promo yang berlaku.</p>
+        </div>
+        <div class="package-grid">
+          <div class="pkg"><div class="amount">50</div><div class="label">Gold · $0.49</div></div>
+          <div class="pkg"><div class="amount">100</div><div class="label">Gold · $0.99</div></div>
+          <div class="pkg"><div class="amount">500</div><div class="label">Gold · $4.99</div></div>
+          <div class="pkg"><div class="amount">1.000</div><div class="label">Gold · $9.99</div></div>
+          <div class="pkg"><div class="amount">2.000</div><div class="label">Gold · $19.99</div></div>
+          <div class="pkg"><div class="amount">5.000</div><div class="label">Gold · $49.99</div></div>
+        </div>
+        <p style="color:var(--muted); font-size:.88rem; margin-top:16px;">Selain Gold, tersedia juga <strong style="color:var(--text)">Strike Pass (Elite)</strong> sekitar $3.99–$8.99 dan <strong style="color:var(--text)">Level-Up Pass</strong> sekitar $1.99–$7.90, tergantung region dan platform.</p>
+      </div>
+    </section>
+
+    <!-- SECTION: TOP UP BS (anchor #top-up-bs) -->
+    <section class="section" id="top-up-bs">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">Top Up BS</span>
+          <h2>Top Up BS — Cara Cepat Isi <span>Gold Blood Strike</span></h2>
+          <p>Top up BS tidak meminta login akun. Kamu hanya perlu User ID. ID ini bisa dilihat langsung dari menu profil di dalam game.</p>
+          <ul class="checklist">
+            <li><strong>Buka Blood Strike</strong> dan login ke akunmu.</li>
+            <li><strong>Tap avatar</strong> di pojok kiri atas layar utama.</li>
+            <li><strong>Lihat User ID</strong> yang tertera di bawah nama profil atau di dekat ikon profil. Salin tanpa spasi.</li>
+            <li><strong>Masukkan User ID</strong> ke kolom yang diminta saat top up. Jangan pernah memberikan password atau kode OTP kepada siapa pun.</li>
+            <li><strong>Pilih nominal Gold</strong> atau Strike Pass, lalu selesaikan pembayaran.</li>
+            <li><strong>Cek saldo Gold</strong> di lobby setelah transaksi. Jika belum masuk, tunggu hingga 15 menit lalu restart game.</li>
+          </ul>
+        </div>
+        <div class="notice">Peringatan: Kesalahan penulisan User ID bukan tanggung jawab penyedia top up. Gold yang sudah masuk ke ID yang salah umumnya tidak dapat dikembalikan atau direfund. Selalu periksa ulang ID sebelum membayar.</div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="kicker">FAQ</span>
+          <h2>Pertanyaan Seputar <span>Top Up Game Blood Strike</span></h2>
+          <p>Ringkasan hal-hal yang paling sering ditanyakan sebelum melakukan top up Gold Blood Strike.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Apakah top up Blood Strike perlu login akun?</summary>
+            <p>Tidak. Top up Gold Blood Strike dilakukan dengan memasukkan User ID. Kamu tidak perlu memberikan password, email, atau kode verifikasi apa pun. Platform top up yang legitimate tidak meminta kredensial akunmu.</p>
+          </details>
+          <details>
+            <summary>Di mana saya menemukan User ID Blood Strike?</summary>
+            <p>Buka game, login, lalu tap avatar di pojok kiri atas. User ID akan tampil di halaman profil, biasanya di bawah nama profil atau di dekat ikon profil. Salin persis seperti yang tertera.</p>
+          </details>
+          <details>
+            <summary>Berapa lama Gold masuk setelah pembayaran?</summary>
+            <p>Umumnya 1–10 menit. Jika Gold belum muncul, coba restart game (force close lalu buka lagi) dan cek kembali saldo di lobby. Jika setelah 15 menit masih belum masuk, hubungi layanan pelanggan platform top up dengan menyertakan bukti transaksi dan User ID.</p>
+          </details>
+          <details>
+            <summary>Apakah Gold Blood Strike bisa kedaluwarsa?</summary>
+            <p>Gold adalah mata uang premium yang tidak kedaluwarsa dan berlaku lintas season. Gold dapat digunakan untuk membeli crate senjata, skin, Striker, dan Strike Pass di toko dalam game.</p>
+          </details>
+          <details>
+            <summary>Apa bedanya Gold dan Bond?</summary>
+            <p>Gold adalah mata uang premium langsung di Blood Strike. Bond adalah token dealer yang digunakan di platform top up pihak ketiga untuk mengonversi atau membeli paket Gold. Dalam transaksi yang didukung, Bond berfungsi sebagai perantara nilai yang dikonversi menjadi Gold.</p>
+          </details>
+          <details>
+            <summary>Apakah top up pihak ketiga aman?</summary>
+            <p>Selama platform tidak meminta password akun dan hanya meminta User ID, risikonya relatif terkendali. Namun tetap ada risiko jika User ID salah, atau jika platform tidak resmi. Pilih platform yang memiliki ulasan jelas, kebijakan refund, dan layanan pelanggan yang responsif. Hindari memberikan data login dalam kondisi apa pun.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <div><strong style="color:var(--text)">Top Up Game Blood Strike</strong><br>© <span id="year">2026</span> Informasi nominal &amp; prosedur. Bukan situs resmi Blood Strike.</div>
+      <div class="footer-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#top-up-game">Top Up Game</a>
+        <a href="#top-up-bs">Top Up BS</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
